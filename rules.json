@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "https://www.youtube.com/",
+      "resourceTypes": ["main_frame"],
+      "regexFilter": "^https://www\\.youtube\\.com/(?:$|\\?.*)"
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "https://www.youtube.com/feed/subscriptions",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]

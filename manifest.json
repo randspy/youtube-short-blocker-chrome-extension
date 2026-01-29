@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Shorts Hider",
+  "version": "1.0.0",
+  "description": "Hides YouTube Shorts on home and subscriptions.",
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["shorts-hider.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
